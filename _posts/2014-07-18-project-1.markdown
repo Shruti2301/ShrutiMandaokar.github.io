@@ -1,15 +1,15 @@
 ---
-title: Dreams
-subtitle: Website Design
+title: Textual Emotion Cause Pair Extraction
+subtitle: SemEval 2024 | Natural Language Processing
 layout: default
 modal-id: 1
 date: 2014-07-18
 img: dreams.png
 thumbnail: dreams-thumbnail.png
-alt: image-alt
-project-date: April 2014
-client: Start Bootstrap
-category: Web Development
-description: Lorem ipsum dolor sit amet, usu cu alterum nominavi lobortis. At duo novum diceret. Tantas apeirian vix et, usu sanctus postulant inciderint ut, populo diceret necessitatibus in vim. Cu eum dicam feugiat noluisse.
-
+alt: ""
+project-date: 2024
+category: Natural Language Processing
+project-url: "https://github.com/Shruti2301/Textual-Emotion-Cause-Pair-Extraction-in-Conversations"
+description: >-
+  Developed an emotion-cause extraction pipeline combining RoBERTa and Logistic Regression, achieving 72% accuracy.
 ---

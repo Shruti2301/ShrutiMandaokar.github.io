@@ -1,15 +1,14 @@
 ---
-title: Escape
-subtitle: Website Design
+title: Adversarial Attack Defense Analysis
+subtitle: Adversarial Machine Learning
 layout: default
 modal-id: 2
 date: 2014-07-17
 img: escape.png
 thumbnail: escape-thumbnail.png
-alt: image-alt
-project-date: April 2014
-client: Start Bootstrap
-category: Web Development
-description: Lorem ipsum dolor sit amet, usu cu alterum nominavi lobortis. At duo novum diceret. Tantas apeirian vix et, usu sanctus postulant inciderint ut, populo diceret necessitatibus in vim. Cu eum dicam feugiat noluisse.
-
+alt: ""
+category: Adversarial Machine Learning
+project-url: "https://github.com/Shruti2301/Feature-Distillation-as-an-Enhancement-for-Adversarial-ML"
+description: >-
+  Created adversarial examples to test seven defense models and explored how feature distillation can improve attack bypass rates.
 ---

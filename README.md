@@ -1,30 +1,13 @@
-Agency Jekyll theme
-====================
+# Shruti Mandaokar - Portfolio
 
-Agency theme based on [Agency bootstrap theme ](https://startbootstrap.com/template-overviews/agency/)
+Personal portfolio and publication site built with Jekyll and the Agency theme, hosted on GitHub Pages.
 
-# How to use
+## Site content
 
-###Portfolio 
+- Site title, description, email, and social links: `_config.yml`
+- Intro and navigation: `_includes/header.html`
+- Skills, about, experience, and contact sections: `_includes/`
+- Projects and publications: `_posts/`
+- Footer: `_includes/footer.html`
 
-Portfolio projects are in '/_posts'
-
-Images are in '/img/portfolio'
-
-###About
-
-Images are in '/img/about/'
-
-###Team
-
-Team members and info are in '_config.yml'
-
-Images are in '/img/team/'
-
-
-# Demo
-
-View this jekyll theme in action [here](https://y7kim.github.io/agency-jekyll-theme)
-
-=========
-For more details, read [documentation](http://jekyllrb.com/)
+Each project post can include `title`, `subtitle`, `description`, `category`, `project-date`, and `project-url` front matter. Projects with a `project-url` display a link to their repository.

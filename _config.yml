@@ -1,65 +1,14 @@
-url: https://ShrutiMandaokar.github.io
-#baseurl: /agency-jekyll-theme/
+url: "https://shrutimandaokar.github.io"
 
-# Site settings
-title: Hi, I am Shruti Mandaokar
-email: shrutimandaokar.connect@gmail.com
-description: "Hi there 👋 I'm Shruti Mandaokar, a Data Science and Computer Vision Enthusiast.My areas of interest include Image Vision, Machine Vision applications in software and hardware."
+title: "Shruti Mandaokar"
+email: "shrutimandaokar.connect@gmail.com"
+description: "Software engineer focused on applied AI, machine learning, and practical data-driven applications."
 
-
-# Team names, titles and social links
-people:
-- name: Kay Garland
-  pic: 1
-  position: Lead Designer
-  social:
-    - title: twitter
-      url: #
-    - title: facebook
-      url: #
-    - title: stack-overflow
-      url: #
-
-- name: Larry Parker
-  pic: 2
-  position: Lead Marketer
-  social:
-    - title: twitter
-      url: #
-    - title: facebook
-      url: #
-    - title: linkedin
-      url: #
-
-- name: Diana Petersen
-  pic: 3
-  position: Lead Developer
-  social:
-    - title: twitter
-      url: #
-    - title: facebook
-      url: #
-    - title: google-plus
-      url: #
-
-# Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, linkedin, etc.)
 social:
-  - title: twitter
-    url: http://twitter.com/jekyllrb
-  - title: facebook
-    url:
-  - title: stack-overflow
-    url: http://stackoverflow.com/questions/tagged/jekyll
-  - title: bitbucket 
-    url: http://bitbucket.org/jekyll
   - title: github
-    url: http://github.com/jekyll
+    url: https://github.com/Shruti2301
+  - title: linkedin
+    url: https://www.linkedin.com/in/shruti-mandaokar
 
-# Postal address (add as many lines as necessary)
-address:
-  - line: 3481 Melrose Place
-  - line: Beverly Hills, CA 90210
-
-# Build settings
 markdown: kramdown
 permalink: pretty

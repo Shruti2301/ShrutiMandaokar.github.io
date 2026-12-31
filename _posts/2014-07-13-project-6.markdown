@@ -1,14 +1,14 @@
 ---
-title: Gas Detection Using Multisensor Fusion
-subtitle: Graphic Design
+title: Gas Detection Using AI-Based Sensor Fusion
+subtitle: Research Publication
 layout: default
 modal-id: 6
-date: 2014-07-15
+date: 2014-07-13
 img: roundicons.png
 thumbnail: roundicons-thumbnail.png
-alt: image-alt
-project-date: April 2014
-client: Start Bootstrap
+alt: ""
+project-date: 2021
 category: Sensor Fusion
-description: This is a Gas Detection Project using AI does sensor fusion and analysis.
+description: >-
+  Research on gas detection using AI-based sensor fusion, published in Applied System Innovation in 2021.
 ---
